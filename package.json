@@ -1,0 +1,22 @@
+{
+  "name": "cyclic-correlation-gaussian-period-dlp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency arbitrary-precision verification suite for Multiplicative-Shift Cyclic Correlation and Bipartite Fourier Grids for Pairing Target-Group Discrete Logarithms",
+  "author": "Juho Hanhimäki <hi@hellkama.eu>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/juho-hanhimaki/cyclic-correlation-gaussian-period-dlp.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node scripts/run_all.js",
+    "verify": "node scripts/run_all.js",
+    "verify:algebra": "node scripts/verify_algebra_and_recovery.js",
+    "verify:curves": "node scripts/verify_curves_and_primes.js",
+    "verify:tables": "node scripts/reproduce_tables.js"
+  }
+}

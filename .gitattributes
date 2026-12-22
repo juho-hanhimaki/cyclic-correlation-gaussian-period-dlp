@@ -1,0 +1,7 @@
+* text=auto
+*.js text eol=lf
+*.tex text eol=lf
+*.bib text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.pdf binary
